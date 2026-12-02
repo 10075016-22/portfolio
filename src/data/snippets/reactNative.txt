@@ -1,0 +1,15 @@
+import { useState } from 'react'
+import { Pressable, Text, View } from 'react-native'
+
+export function HelloScreen() {
+  const [taps, setTaps] = useState(0)
+
+  return (
+    <View style={styles.center}>
+      <Text style={styles.title}>Hi, I'm Santiago 👋</Text>
+      <Pressable onPress={() => setTaps(taps + 1)}>
+        <Text>Tapped {taps} times, on iOS and Android</Text>
+      </Pressable>
+    </View>
+  )
+}

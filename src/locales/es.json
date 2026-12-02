@@ -1,0 +1,222 @@
+{
+  "common": {
+    "close": "Cerrar"
+  },
+  "titles": {
+    "aboutMe": "Sobre mí",
+    "habilities": "Habilidades y Conocimientos",
+    "workExperience": "Experiencia laboral",
+    "projects": "Proyectos Realizados",
+    "contact": "Contacto"
+  },
+  "text": {
+    "aboutMe": "Soy Santiago, ingeniero de sistemas y desarrollador de software. Llevo más de 7 años convirtiendo ideas en productos que la gente usa de verdad. Hoy construyo apps móviles y web en Taggley; antes pasé por Vue, Angular, Node.js y PHP, del backend al último detalle de la interfaz. Cuido lo que casi nadie ve pero todos sienten: interfaces que responden al instante, flujos que no hacen pensar y sistemas que aguantan cuando más se usan."
+  },
+  "others": {
+    "years": "Años",
+    "actualidad": "Actualidad",
+    "year": "Año"
+  },
+  "cargos": {
+    "backend": "Desarrollador Backend",
+    "frontend": "Desarrollador Frontend",
+    "fullstacks": "Desarrollador Fullstack",
+    "ingenieroSoftware": "Ingeniero de software",
+    "desarrolladorSoftware": "Desarrollador de software",
+    "desarrolladorWeb": "Desarrollador Web",
+    "semisenior": "Semisenior",
+    "junior": "Junior",
+    "ingenieroDesarrollo": "Ingeniero de desarrollo"
+  },
+  "experience": {
+    "items": {
+      "taggley": {
+        "location": "Remoto, Canadá",
+        "highlights": [
+          "Desarrollo y mantenimiento de las apps de iOS y Android de Taggley, plataforma de análisis de video de hockey con IA que usan organizaciones, equipos, entrenadores, jugadores y familias, con React Native, TypeScript y Swift.",
+          "Desarrollé funcionalidades de Video Review y Voiceover: dibujos sincronizados con el frame del video, grabación de audio, reproducción y navegación de clips, y voiceovers que combinan varios clips.",
+          "Mejoré la subida de videos grandes con transferencias multiparte, progreso por clip, reintentos, recuperación de transferencias detenidas y subida en segundo plano con Live Activities de iOS.",
+          "Implementé flujos de suscripción y facturación de App Store, y mejoré la estabilidad de las llamadas en vivo con WebRTC (renovación de credenciales TURN y reconexión).",
+          "App web: desarrollo de nuevas funcionalidades y lógica de negocio con React y Python (FastAPI), y revisión y ajustes de UI para mantener la paridad con móvil.",
+          "Planificación de sprints trimestrales con el líder técnico y pruebas de funcionalidades en web, iOS y Android."
+        ]
+      },
+      "homepower": {
+        "location": "Medellín, Colombia",
+        "highlights": [
+          "Desarrollé una librería interna de componentes UI con StencilJS usada en las aplicaciones de la compañía.",
+          "Desarrollo de nuevas funcionalidades e historias de usuario en aplicaciones Angular 18+ dentro de un monorepo Nx.",
+          "Pruebas unitarias con Vitest y Jest usando TypeScript."
+        ]
+      },
+      "techboss": {
+        "location": "Remoto, Colombia",
+        "highlights": [
+          "Diseño e implementación de nuevas funcionalidades en Guvi, sistema de control y monitoreo de cámaras de seguridad, con Vue.js, TypeScript, Slim (PHP) y Node.js.",
+          "Integración de comunicación en tiempo real con WebSocket, WebRTC y MQTT.",
+          "Migración del centro de control de Vue.js 2 a Vue.js 3.",
+          "Optimización de consultas SQL e integración de Redis con AWS ElastiCache; trabajo en arquitectura distribuida con NFS.",
+          "Despliegues en AWS EC2 y rediseño visual del producto principal, SEIF."
+        ]
+      },
+      "sipremcol": {
+        "location": "Montería, Colombia",
+        "highlights": [
+          "Líder frontend en el desarrollo de sistemas web (Siprem GD, Lavado y Poda) para control de órdenes de trabajo de clientes como Air-e.",
+          "Desarrollo con PHP, Vue.js, Node.js y MySQL."
+        ]
+      },
+      "gmp": {
+        "location": "Remoto, Colombia",
+        "highlights": [
+          "Desarrollo de funcionalidades backend en Node.js.",
+          "Desarrollo de plugins frontend para Twill CMS con Vue.js y TypeScript."
+        ]
+      },
+      "inxait": {
+        "location": "Remoto, Colombia",
+        "highlights": [
+          "Desarrollo de funcionalidades backend con Laravel y mantenimiento del frontend en Vue.js 2.",
+          "Creación de plantillas HTML para email marketing (Massiv, Mailgun) y piezas publicitarias con Adobe Illustrator."
+        ]
+      },
+      "ies": {
+        "location": "Medellín, Colombia",
+        "highlights": [
+          "Rediseño de vistas web existentes para mejorar UX y usabilidad con Java, Spring Boot y Angular."
+        ]
+      },
+      "sstec": {
+        "location": "Bogotá, Colombia",
+        "highlights": [
+          "Desarrollo frontend e integración de APIs para sistemas web y de escritorio con JavaScript, Node.js y Electron."
+        ]
+      },
+      "gera": {
+        "location": "Montería, Colombia",
+        "highlights": [
+          "Automatización de procesos internos y soporte informático; desarrollo de aplicaciones de escritorio en Java y web con Vue.js y PHP."
+        ]
+      }
+    }
+  },
+  "hover": {
+    "descargar": "Descargar",
+    "hablemosWhatsapp": "Hablemos por whatsapp",
+    "linkedIn": "Visita mi perfil",
+    "gitlab": "Visita mi perfil de Gitlab",
+    "github": "Visita mi perfil de Github",
+    "email": "Contactame por correo"
+  },
+  "contact": {
+    "subtitle": "¿Tienes un proyecto en mente?",
+    "description": "Estoy siempre interesado en nuevas oportunidades y proyectos desafiantes. No dudes en contactarme si quieres trabajar juntos o simplemente quieres charlar sobre tecnología.",
+    "mylinkedIn": "Mi perfil de LinkedIn"
+  },
+  "projects": {
+    "all": "Todos",
+    "features": "Características principales",
+    "technologies": "Tecnologías utilizadas",
+    "demo": "Demo",
+    "code": "Código",
+    "status": "Estado",
+    "inProduction": "En Producción",
+    "inDevelopment": "En Desarrollo",
+    "paused": "Pausado",
+    "finished": "Completado",
+    "items": {
+      "prestamos": {
+        "title": "Control de Préstamos",
+        "description": "Todo un negocio de préstamos en una sola plataforma: cartera, cobros, inversionistas y contabilidad.",
+        "fullDescription": "Muchos negocios de préstamos se manejan entre hojas de cálculo, cuadernos y recibos sueltos. Control de Préstamos reemplaza todo eso con una plataforma multiempresa en la que cada negocio controla su cartera de punta a punta: el desembolso, el cronograma de cuotas, el cobro, la mora y el reparto de rendimientos con sus inversionistas. Cada movimiento queda registrado en una contabilidad de partida doble inmutable, auditada y lista para exportar."
+      },
+      "quakewatch": {
+        "title": "QuakeWatch",
+        "description": "La actividad sísmica del planeta, en vivo y sobre un mapa.",
+        "fullDescription": "QuakeWatch toma un flujo de datos sísmicos públicos y lo convierte en un centro de monitoreo fácil de leer. Cada sismo aparece en el mapa con su magnitud, profundidad y ubicación, y con un clic llegas al reporte oficial completo. Puedes ver el mundo entero o solo Colombia, filtrar por intensidad y ver primero lo que pasa cerca de ti."
+      },
+      "things": {
+        "title": "Things",
+        "description": "Una vitrina con personalidad para una marca de estampado y prendas personalizadas.",
+        "fullDescription": "Things necesitaba más que un catálogo: una vitrina que transmitiera el estilo de la marca y convirtiera visitas en encargos. El sitio presenta los diseños propios como colecciones editoriales, filtrables por prenda (hoodies, camisetas, tote bags, crochet), y lleva al visitante de la inspiración al pedido personalizado en pocos pasos."
+      },
+      "regisst": {
+        "title": "REGISST",
+        "description": "La documentación de seguridad y salud en el trabajo, centralizada y lista para auditoría.",
+        "fullDescription": "REGISST centraliza la documentación del Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST): documentos, responsables y accesos en un solo lugar, sin carpetas perdidas. Tiene una API REST modular en Laravel y un frontend en Vue 3 con TypeScript, pensados para crecer módulo a módulo."
+      },
+      "millersDesigns": {
+        "title": "Miller's Designs",
+        "description": "La carta de presentación digital de un estudio de diseño gráfico.",
+        "fullDescription": "Miller's Designs es la vitrina de un estudio de diseño gráfico: un sitio visual que muestra su trabajo y sus servicios, y le facilita a un cliente potencial dar el siguiente paso. Construido con React, TypeScript y Tailwind sobre un backend en Laravel."
+      },
+      "naafar": {
+        "title": "Naafar Travel",
+        "description": "Sorteos de viajes con pago en línea, de la compra al anuncio del ganador.",
+        "fullDescription": "Naafar Travel maneja el ciclo completo de una campaña de sorteos de viajes: los participantes pagan en línea con Wompi, el equipo administra sorteos y premios desde su panel, y los ganadores reciben la noticia por correo. Todo en una sola plataforma."
+      }
+    }
+  },
+  "projectsfeatures": {
+    "gestionDocumentos": "Documentación del SG-SST centralizada y siempre a mano",
+    "gestionUsuarios": "Administración de usuarios",
+    "gestionRoles": "Roles y permisos a la medida de cada equipo",
+    "gestionPermisos": "Permisos por módulo",
+    "gestionSorteos": "Creación y administración de sorteos",
+    "gestionPremios": "Catálogo de premios",
+    "gestionGanadores": "Registro de ganadores",
+    "gestionEnvioCorreos": "Correos automáticos con novedades y resultados",
+    "integracionWompi": "Pagos en línea con Wompi",
+    "diseñoResponsive": "Experiencia cuidada en móvil, tablet y escritorio",
+    "prestamosCalendario": "Préstamos a cuota fija, solo interés o pago único, con alerta de tasa de usura",
+    "prestamosPagos": "Cada pago se aplica solo a mora, intereses y capital, con recibo imprimible",
+    "prestamosInversionistas": "Cada inversionista ve cuánto aportó a cada préstamo y cuánto le rinde",
+    "prestamosContabilidad": "Contabilidad de partida doble inmutable, con reportes en PDF y CSV",
+    "quakeTiempoReal": "Feed en vivo: los sismos nuevos aparecen sin recargar la página",
+    "quakeMapa": "Mapa interactivo con la ficha de cada evento",
+    "quakeFiltros": "Vista global o solo Colombia, con filtros por magnitud y periodo",
+    "quakeUbicacion": "Ordena los eventos según tu ubicación",
+    "thingsColecciones": "Colecciones editoriales filtrables por tipo de prenda",
+    "thingsEncargos": "Camino directo para pedir un diseño personalizado",
+    "multiidioma": "Disponible en español e inglés"
+  },
+  "nav": {
+    "about": "Sobre mí",
+    "skills": "Habilidades",
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "contact": "Contacto",
+    "menu": "Menú",
+    "close": "Cerrar menú",
+    "language": "Cambiar idioma",
+    "theme": "Cambiar tema",
+    "home": "Inicio"
+  },
+  "hero": {
+    "eyebrow": "Desarrollador de Software · Medellín, CO",
+    "tagline": "Construyo apps web y móviles de principio a fin: desde la lógica de negocio hasta el último detalle de la interfaz.",
+    "ctaProjects": "Ver proyectos",
+    "ctaCv": "Descargar CV",
+    "scroll": "Desliza"
+  },
+  "about": {
+    "stats": {
+      "years": "años de experiencia",
+      "companies": "empresas",
+      "technologies": "tecnologías"
+    }
+  },
+  "footer": {
+    "backToTop": "Volver arriba",
+    "rights": "Todos los derechos reservados."
+  },
+  "skills": {
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "lines": "líneas",
+    "minimize": "Minimizar",
+    "maximize": "Maximizar",
+    "restore": "Restaurar",
+    "minimized": "Ventana minimizada"
+  }
+}

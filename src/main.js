@@ -6,8 +6,8 @@ import router from './router'
 
 import './assets/style.css'
 
-import en from './locale/en.json'
-import es from './locale/es.json'
+import en from './locales/en.json'
+import es from './locales/es.json'
 
 const i18n = createI18n({
   legacy: false,

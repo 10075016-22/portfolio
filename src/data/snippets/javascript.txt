@@ -1,0 +1,11 @@
+const santiago = {
+  role: 'Software Developer',
+  base: 'Medellín, Colombia',
+  stack: ['Vue', 'React', 'Node.js'],
+}
+
+const greet = ({ role, base }) =>
+  `Hi 👋 I'm a ${role} based in ${base}`
+
+console.log(greet(santiago))
+// → Hi 👋 I'm a Software Developer based in Medellín, Colombia

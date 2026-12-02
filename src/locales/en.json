@@ -1,0 +1,222 @@
+{
+  "common": {
+    "close": "Close"
+  },
+  "titles": {
+    "aboutMe": "About me",
+    "habilities": "Skills and Knowledge",
+    "workExperience": "Work experience",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "text": {
+    "aboutMe": "I'm Santiago, a systems engineer and software developer. For over 7 years I've been turning ideas into products people actually use. Today I build mobile and web apps at Taggley; before that I worked across Vue, Angular, Node.js and PHP, from the backend to the last interface detail. I sweat what almost nobody sees but everybody feels: interfaces that respond instantly, flows that need no thinking, and systems that hold up when they're used the most."
+  },
+  "others": {
+    "years": "Years",
+    "actualidad": "Present",
+    "year": "Year"
+  },
+  "cargos": {
+    "backend": "Backend developer",
+    "frontend": "Frontend developer",
+    "fullstacks": "Fullstacks developer",
+    "ingenieroSoftware": "Software Engineer",
+    "desarrolladorSoftware": "Software developer",
+    "desarrolladorWeb": "Web developer",
+    "semisenior": "Semisenior",
+    "junior": "Junior",
+    "ingenieroDesarrollo": "Development Engineer"
+  },
+  "experience": {
+    "items": {
+      "taggley": {
+        "location": "Remote, Canada",
+        "highlights": [
+          "Building and maintaining the iOS and Android apps of Taggley, an AI-powered hockey video analysis platform used by organizations, teams, coaches, players and families, with React Native, TypeScript and Swift.",
+          "Built the Video Review and Voiceover features: drawings synced to video frames, audio recording, clip playback and navigation, and voiceovers that combine multiple clips.",
+          "Improved large video uploads with multipart transfers, per-clip progress, retries, recovery of stalled transfers and background uploads with iOS Live Activities.",
+          "Implemented App Store subscription and billing flows, and improved the stability of live WebRTC calls (TURN credential renewal and reconnection).",
+          "Web app: new features and business logic with React and Python (FastAPI), plus UI review and fixes to keep parity with mobile.",
+          "Quarterly sprint planning with the tech lead and feature testing across web, iOS and Android."
+        ]
+      },
+      "homepower": {
+        "location": "Medellín, Colombia",
+        "highlights": [
+          "Built an internal UI component library with StencilJS used across the company's applications.",
+          "Developed new features and user stories in Angular 18+ applications inside an Nx monorepo.",
+          "Unit testing with Vitest and Jest using TypeScript."
+        ]
+      },
+      "techboss": {
+        "location": "Remote, Colombia",
+        "highlights": [
+          "Designed and implemented new features for Guvi, a security camera control and monitoring system, with Vue.js, TypeScript, Slim (PHP) and Node.js.",
+          "Integrated real-time communication with WebSocket, WebRTC and MQTT.",
+          "Migrated the control center from Vue.js 2 to Vue.js 3.",
+          "Optimized SQL queries and integrated Redis with AWS ElastiCache; worked on a distributed architecture with NFS.",
+          "Deployments on AWS EC2 and visual redesign of the main product, SEIF."
+        ]
+      },
+      "sipremcol": {
+        "location": "Montería, Colombia",
+        "highlights": [
+          "Frontend lead in the development of web systems (Siprem GD, Lavado and Poda) to manage work orders for clients such as Air-e.",
+          "Development with PHP, Vue.js, Node.js and MySQL."
+        ]
+      },
+      "gmp": {
+        "location": "Remote, Colombia",
+        "highlights": [
+          "Built backend features in Node.js.",
+          "Built frontend plugins for Twill CMS with Vue.js and TypeScript."
+        ]
+      },
+      "inxait": {
+        "location": "Remote, Colombia",
+        "highlights": [
+          "Built backend features with Laravel and maintained the Vue.js 2 frontend.",
+          "Created HTML email marketing templates (Massiv, Mailgun) and advertising pieces with Adobe Illustrator."
+        ]
+      },
+      "ies": {
+        "location": "Medellín, Colombia",
+        "highlights": [
+          "Redesigned existing web views to improve UX and usability with Java, Spring Boot and Angular."
+        ]
+      },
+      "sstec": {
+        "location": "Bogotá, Colombia",
+        "highlights": [
+          "Frontend development and API integration for web and desktop systems with JavaScript, Node.js and Electron."
+        ]
+      },
+      "gera": {
+        "location": "Montería, Colombia",
+        "highlights": [
+          "Automated internal processes and provided IT support; built desktop applications in Java and web applications with Vue.js and PHP."
+        ]
+      }
+    }
+  },
+  "hover": {
+    "descargar": "Download",
+    "hablemosWhatsapp": "Let's talk by whatsapp",
+    "linkedIn": "Visit my profile",
+    "gitlab": "Visit my Gitlab profile",
+    "github": "Visit my Github profile",
+    "email": "Contact me by mail"
+  },
+  "contact": {
+    "subtitle": "Have a project in mind?",
+    "description": "I'm always interested in new opportunities and challenging projects. Don't hesitate to contact me if you want to work together or just want to chat about technology.",
+    "mylinkedIn": "My linkedIn profile"
+  },
+  "projects": {
+    "all": "All",
+    "features": "Main features",
+    "technologies": "Technologies used",
+    "demo": "Demo",
+    "code": "Code",
+    "status": "Status",
+    "inProduction": "In Production",
+    "inDevelopment": "In Development",
+    "paused": "Paused",
+    "finished": "Finished",
+    "items": {
+      "prestamos": {
+        "title": "Loan Control",
+        "description": "An entire lending business on one platform: portfolio, collections, investors and accounting.",
+        "fullDescription": "Many lending businesses run on spreadsheets, notebooks and loose receipts. Loan Control replaces all of that with a multi-tenant platform where each business manages its portfolio end to end: disbursement, installment schedules, collections, delinquency and investor returns. Every transaction is recorded in an immutable, audited double-entry ledger, ready to export."
+      },
+      "quakewatch": {
+        "title": "QuakeWatch",
+        "description": "The planet's seismic activity, live on a map.",
+        "fullDescription": "QuakeWatch turns a public seismic data feed into an easy-to-read monitoring center. Every earthquake shows up on the map with its magnitude, depth and location, and one click takes you to the full official report. View the whole world or just Colombia, filter by intensity and see what is happening near you first."
+      },
+      "things": {
+        "title": "Things",
+        "description": "A storefront with personality for a garment printing and customization brand.",
+        "fullDescription": "Things needed more than a catalog: a storefront that conveys the brand's style and turns visits into orders. The site presents original designs as editorial collections, filterable by garment (hoodies, t-shirts, tote bags, crochet), and takes visitors from inspiration to a custom order in a few steps."
+      },
+      "regisst": {
+        "title": "REGISST",
+        "description": "Workplace health and safety documentation, centralized and ready for audits.",
+        "fullDescription": "REGISST centralizes the documentation of a company's Occupational Health and Safety Management System: documents, owners and access in one place, with no lost folders. It has a modular REST API in Laravel and a Vue 3 + TypeScript frontend, built to grow one module at a time."
+      },
+      "millersDesigns": {
+        "title": "Miller's Designs",
+        "description": "A graphic design studio's digital calling card.",
+        "fullDescription": "Miller's Designs is the storefront of a graphic design studio: a visual site that shows off its work and services and makes it easy for a prospective client to take the next step. Built with React, TypeScript and Tailwind on a Laravel backend."
+      },
+      "naafar": {
+        "title": "Naafar Travel",
+        "description": "Travel giveaways with online payments, from ticket purchase to the winner announcement.",
+        "fullDescription": "Naafar Travel handles the full cycle of a travel giveaway campaign: participants pay online with Wompi, the team manages giveaways and prizes from its dashboard, and winners get the news by email. All on a single platform."
+      }
+    }
+  },
+  "projectsfeatures": {
+    "gestionDocumentos": "Health and safety documentation centralized and always at hand",
+    "gestionUsuarios": "User management",
+    "gestionRoles": "Roles and permissions tailored to each team",
+    "gestionPermisos": "Per-module permissions",
+    "gestionSorteos": "Giveaway creation and management",
+    "gestionPremios": "Prize catalog",
+    "gestionGanadores": "Winner records",
+    "gestionEnvioCorreos": "Automatic emails with updates and results",
+    "integracionWompi": "Online payments with Wompi",
+    "diseñoResponsive": "A polished experience on mobile, tablet and desktop",
+    "prestamosCalendario": "Fixed-installment, interest-only and bullet loans, with a usury-rate warning",
+    "prestamosPagos": "Each payment is applied to late fees, interest and principal automatically, with a printable receipt",
+    "prestamosInversionistas": "Each investor sees what they put into every loan and what it earns",
+    "prestamosContabilidad": "Immutable double-entry ledger with PDF and CSV reports",
+    "quakeTiempoReal": "Live feed: new earthquakes appear without reloading",
+    "quakeMapa": "Interactive map with a detail card for each event",
+    "quakeFiltros": "Global or Colombia-only view, with magnitude and time filters",
+    "quakeUbicacion": "Sorts events by your location",
+    "thingsColecciones": "Editorial collections filterable by garment type",
+    "thingsEncargos": "A direct path to request a custom design",
+    "multiidioma": "Available in Spanish and English"
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close menu",
+    "language": "Change language",
+    "theme": "Toggle theme",
+    "home": "Home"
+  },
+  "hero": {
+    "eyebrow": "Software Developer · Medellín, CO",
+    "tagline": "I build web and mobile apps end to end: from business logic down to the last interface detail.",
+    "ctaProjects": "View projects",
+    "ctaCv": "Download CV",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "stats": {
+      "years": "years of experience",
+      "companies": "companies",
+      "technologies": "technologies"
+    }
+  },
+  "footer": {
+    "backToTop": "Back to top",
+    "rights": "All rights reserved."
+  },
+  "skills": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "lines": "lines",
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "minimized": "Minimized window"
+  }
+}

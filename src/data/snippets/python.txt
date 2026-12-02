@@ -1,0 +1,13 @@
+from dataclasses import dataclass
+
+
+@dataclass
+class Developer:
+    name: str = "Santiago"
+    stack: tuple[str, ...] = ("FastAPI", "Python")
+
+    def greet(self) -> str:
+        return f"Hi, I'm {self.name}, building APIs with {self.stack[0]}"
+
+
+print(Developer().greet())

@@ -1,0 +1,8 @@
+// Most used technologies across my projects
+db.projects.aggregate([
+  { $match: { developer: 'Santiago' } },
+  { $unwind: '$stack' },
+  { $group: { _id: '$stack', total: { $sum: 1 } } },
+  { $sort: { total: -1 } },
+  { $limit: 5 },
+])

@@ -1,0 +1,13 @@
+# Static site: S3 + CloudFront
+Resources:
+  PortfolioBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: santiago-portfolio
+
+  Cdn:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        Comment: Fast everywhere

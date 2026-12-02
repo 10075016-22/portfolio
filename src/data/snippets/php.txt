@@ -1,0 +1,16 @@
+<?php
+
+final class Developer
+{
+    public function __construct(
+        private string $name = 'Santiago',
+        private int $years = 5,
+    ) {}
+
+    public function greet(): string
+    {
+        return "Hi, I'm {$this->name}: {$this->years} years shipping PHP";
+    }
+}
+
+echo (new Developer())->greet();

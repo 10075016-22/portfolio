@@ -1,0 +1,11 @@
+<script setup>
+import { ref, computed } from 'vue'
+
+const years = ref(5)
+const message = computed(() => `${years.value} years building with Vue`)
+</script>
+
+<template>
+  <h1 class="hello">{{ message }}</h1>
+  <button @click="years++">One more year</button>
+</template>

@@ -1,0 +1,14 @@
+interface Developer {
+  name: string
+  stack: readonly string[]
+  available: boolean
+}
+
+const me = {
+  name: 'Santiago',
+  stack: ['React Native', 'Angular', 'Vue'],
+  available: true,
+} as const satisfies Developer
+
+type Stack = (typeof me.stack)[number]
+// "React Native" | "Angular" | "Vue"

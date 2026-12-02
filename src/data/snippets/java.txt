@@ -1,0 +1,11 @@
+public record Developer(String name, int years) {
+
+    public String greet() {
+        return "Hi, I'm %s".formatted(name);
+    }
+
+    public static void main(String[] args) {
+        var me = new Developer("Santiago", 2);
+        System.out.println(me.greet());
+    }
+}

@@ -1,0 +1,9 @@
+SELECT t.name   AS technology,
+       COUNT(*) AS projects
+FROM projects p
+JOIN project_tech pt ON pt.project_id = p.id
+JOIN technologies t  ON t.id = pt.tech_id
+WHERE p.developer = 'Santiago'
+GROUP BY t.name
+ORDER BY projects DESC
+LIMIT 5;

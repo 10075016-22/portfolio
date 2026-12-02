@@ -1,0 +1,15 @@
+type Message = { role: 'system' | 'user'; content: string }
+
+async function askAboutSantiago(question: string, llm: LLM) {
+  // Retrieve the most relevant pieces of this portfolio
+  const context = await searchPortfolio(question, { topK: 3 })
+
+  const messages: Message[] = [
+    { role: 'system', content: `Answer using only this context: ${context}` },
+    { role: 'user', content: question },
+  ]
+
+  return llm.chat(messages, { temperature: 0.2 })
+}
+
+await askAboutSantiago('Why should we work with him?', llm)

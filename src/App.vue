@@ -1,33 +1,50 @@
 <template>
-  <div class="relative min-h-screen">
-    <PortfolioThreeBackdrop />
-    <div class="relative z-0 text-[rgb(var(--v-theme-on-surface))]">
-      <main class="mx-auto max-w-5xl px-4 py-6 sm:px-6">
-        <router-view v-slot="{ Component }">
-          <Transition name="locale" mode="out-in">
-            <component
-              :is="Component"
-              :key="`${route.path}-${locale}`"
-            />
-          </Transition>
-        </router-view>
-      </main>
-    </div>
-  </div>
+  <BackgroundScene />
+  <SiteNav />
+  <router-view v-slot="{ Component }">
+    <Transition name="locale" mode="out-in" @after-enter="refreshTriggers">
+      <component :is="Component" :key="`${route.path}-${locale}`" />
+    </Transition>
+  </router-view>
 </template>
 
 <script setup>
+import { onMounted, onBeforeUnmount } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
-import PortfolioThreeBackdrop from '@/components/effects/PortfolioThreeBackdrop.vue'
+import BackgroundScene from '@/components/effects/BackgroundScene.vue'
+import SiteNav from '@/components/layout/SiteNav.vue'
 import { providePortfolioTheme } from '@/composables/usePortfolioTheme.js'
+import { ScrollTrigger } from '@/motion/gsap.js'
+import { initSmoothScroll, destroySmoothScroll } from '@/motion/smoothScroll.js'
+
+defineOptions({ name: 'App' })
 
 providePortfolioTheme()
 
 const route = useRoute()
 const { locale } = useI18n()
 
-defineOptions({
-  name: 'App',
+function refreshTriggers() {
+  ScrollTrigger.refresh()
+}
+
+// Las imágenes y fuentes cambian la altura de la página: recalculamos los triggers
+let resizeObserver = null
+let refreshTimer = 0
+
+onMounted(() => {
+  initSmoothScroll()
+  document.fonts?.ready.then(refreshTriggers)
+  resizeObserver = new ResizeObserver(() => {
+    clearTimeout(refreshTimer)
+    refreshTimer = setTimeout(refreshTriggers, 150)
+  })
+  resizeObserver.observe(document.body)
+})
+
+onBeforeUnmount(() => {
+  resizeObserver?.disconnect()
+  destroySmoothScroll()
 })
 </script>

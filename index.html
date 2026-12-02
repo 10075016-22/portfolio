@@ -1,15 +1,32 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth motion-reduce:scroll-auto">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Thiago Lopez</title>
+    <title>Santiago López · Desarrollador de Software</title>
+    <meta name="description" content="Portfolio de Santiago López Lázaro, ingeniero de sistemas y desarrollador de software. Apps web y móviles con React, React Native, Vue, Angular y Node.js." />
+    <script>
+        // Aplica el tema guardado antes de pintar para evitar el parpadeo
+        try {
+            var t = localStorage.getItem('portfolio-theme');
+            if (t === 'dark' || (!t || t === 'auto') && matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.classList.add('dark');
+            }
+        } catch (e) {}
+        // Con animaciones activas, el hero arranca oculto hasta que GSAP lo revela
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.documentElement.classList.add('motion');
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" />
 </head>
 
-<body
-    class="min-h-screen min-h-dvh font-sans antialiased bg-[rgb(var(--v-theme-surface)/0.45)] text-[rgb(var(--v-theme-on-surface))] dark:bg-[rgb(15_23_42/0.82)]">
+<body class="min-h-dvh font-sans text-fg antialiased">
     <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
 </body>
