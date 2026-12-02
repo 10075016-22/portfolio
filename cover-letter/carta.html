@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<title>Carta de presentación · Santiago López Lázaro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" />
+<script>
+  // carta.html?lang=en muestra la versión en inglés
+  document.documentElement.lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'es'
+</script>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --ink: #111827;
+    --text: #2b313b;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --accent: #3730a3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 22mm 24mm 18mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  .page > :not(.decor) { position: relative; z-index: 1; }
+  .decor { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+
+  /* ---------- Membrete ---------- */
+  .letterhead { display: flex; justify-content: space-between; align-items: flex-end; gap: 10mm; }
+  .name { font-size: 21pt; font-weight: 600; letter-spacing: -0.015em; line-height: 1.1; color: var(--ink); }
+  .role { margin-top: 1.8mm; font-size: 9.6pt; color: var(--muted); }
+  .contact { text-align: right; font-size: 8.4pt; line-height: 1.65; color: var(--muted); }
+  .rule { margin-top: 7mm; height: 1px; background: var(--line); position: relative; }
+  .rule::before { content: ''; position: absolute; left: 0; top: -0.5px; width: 22mm; height: 2px; background: var(--accent); }
+
+  /* ---------- Cuerpo ---------- */
+  .body {
+    margin-top: 16mm;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 11.6pt;
+    line-height: 1.68;
+    color: var(--text);
+  }
+  .body p + p { margin-top: 5mm; }
+  .body strong { font-weight: 600; color: var(--ink); }
+
+  .signature { margin-top: 12mm; font-family: 'Source Serif 4', Georgia, serif; font-size: 11.6pt; color: var(--text); }
+  .signature .name-sign { margin-top: 2mm; font-family: 'Inter', sans-serif; font-size: 10.4pt; font-weight: 600; color: var(--ink); }
+
+  /* ---------- Pie con habilidades ---------- */
+  footer { margin-top: auto; padding-top: 5mm; border-top: 1px solid var(--line); display: grid; gap: 1.6mm; font-size: 8.2pt; color: var(--text); }
+  footer p { display: grid; grid-template-columns: 27mm 1fr; }
+  footer p > span { font-weight: 600; color: var(--ink); }
+
+  [data-lang] { display: none !important; }
+  html[lang="es"] [data-lang="es"], html[lang="en"] [data-lang="en"] { display: revert !important; }
+</style>
+</head>
+<body>
+<div class="page">
+  <!-- Decoración: órbitas en las esquinas, detrás del contenido -->
+  <svg class="decor" viewBox="0 0 210 297" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="fadeOrbit" x1="1" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#3730a3" stop-opacity="0.30" />
+        <stop offset="1" stop-color="#3730a3" stop-opacity="0.06" />
+      </linearGradient>
+      <radialGradient id="glowBR" cx="1" cy="1" r="0.75">
+        <stop offset="0" stop-color="#3730a3" stop-opacity="0.08" />
+        <stop offset="1" stop-color="#3730a3" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <!-- Esquina superior derecha -->
+    <g fill="none" stroke="#3730a3" stroke-opacity="0.16" stroke-width="0.3">
+      <circle cx="210" cy="0" r="10" />
+      <circle cx="210" cy="0" r="16" />
+      <circle cx="210" cy="0" r="22" />
+    </g>
+    <!-- Sistema de órbitas, abajo a la derecha -->
+    <rect x="130" y="160" width="80" height="137" fill="url(#glowBR)" />
+    <g fill="none" stroke="url(#fadeOrbit)" stroke-width="0.32">
+      <circle cx="240" cy="238" r="26" />
+      <circle cx="240" cy="238" r="38" />
+      <circle cx="240" cy="238" r="50" />
+      <circle cx="240" cy="238" r="62" />
+      <circle cx="240" cy="238" r="74" />
+    </g>
+    <circle cx="181.74" cy="216.79" r="3.2" fill="#3730a3" fill-opacity="0.08" />
+    <circle cx="181.74" cy="216.79" r="1.6" fill="#3730a3" fill-opacity="0.6" />
+    <circle cx="202.84" cy="204.54" r="0.9" fill="#3730a3" fill-opacity="0.35" />
+    <!-- Retícula de puntos, abajo a la izquierda -->
+    <g fill="#3730a3" fill-opacity="0.12"><circle cx="8" cy="212" r="0.35" /><circle cx="8" cy="216" r="0.35" /><circle cx="8" cy="220" r="0.35" /><circle cx="8" cy="224" r="0.35" /><circle cx="8" cy="228" r="0.35" /><circle cx="8" cy="232" r="0.35" /><circle cx="8" cy="236" r="0.35" /><circle cx="8" cy="240" r="0.35" /><circle cx="12" cy="212" r="0.35" /><circle cx="12" cy="216" r="0.35" /><circle cx="12" cy="220" r="0.35" /><circle cx="12" cy="224" r="0.35" /><circle cx="12" cy="228" r="0.35" /><circle cx="12" cy="232" r="0.35" /><circle cx="12" cy="236" r="0.35" /><circle cx="12" cy="240" r="0.35" /><circle cx="16" cy="212" r="0.35" /><circle cx="16" cy="216" r="0.35" /><circle cx="16" cy="220" r="0.35" /><circle cx="16" cy="224" r="0.35" /><circle cx="16" cy="228" r="0.35" /><circle cx="16" cy="232" r="0.35" /><circle cx="16" cy="236" r="0.35" /><circle cx="16" cy="240" r="0.35" /><circle cx="20" cy="212" r="0.35" /><circle cx="20" cy="216" r="0.35" /><circle cx="20" cy="220" r="0.35" /><circle cx="20" cy="224" r="0.35" /><circle cx="20" cy="228" r="0.35" /><circle cx="20" cy="232" r="0.35" /><circle cx="20" cy="236" r="0.35" /><circle cx="20" cy="240" r="0.35" /><circle cx="24" cy="212" r="0.35" /><circle cx="24" cy="216" r="0.35" /><circle cx="24" cy="220" r="0.35" /><circle cx="24" cy="224" r="0.35" /><circle cx="24" cy="228" r="0.35" /><circle cx="24" cy="232" r="0.35" /><circle cx="24" cy="236" r="0.35" /><circle cx="24" cy="240" r="0.35" /><circle cx="28" cy="212" r="0.35" /><circle cx="28" cy="216" r="0.35" /><circle cx="28" cy="220" r="0.35" /><circle cx="28" cy="224" r="0.35" /><circle cx="28" cy="228" r="0.35" /><circle cx="28" cy="232" r="0.35" /><circle cx="28" cy="236" r="0.35" /><circle cx="28" cy="240" r="0.35" /><circle cx="32" cy="212" r="0.35" /><circle cx="32" cy="216" r="0.35" /><circle cx="32" cy="220" r="0.35" /><circle cx="32" cy="224" r="0.35" /><circle cx="32" cy="228" r="0.35" /><circle cx="32" cy="232" r="0.35" /><circle cx="32" cy="236" r="0.35" /><circle cx="32" cy="240" r="0.35" /><circle cx="36" cy="212" r="0.35" /><circle cx="36" cy="216" r="0.35" /><circle cx="36" cy="220" r="0.35" /><circle cx="36" cy="224" r="0.35" /><circle cx="36" cy="228" r="0.35" /><circle cx="36" cy="232" r="0.35" /><circle cx="36" cy="236" r="0.35" /><circle cx="36" cy="240" r="0.35" /></g>
+  </svg>
+  <header>
+    <div class="letterhead">
+      <div>
+        <p class="name">Santiago López Lázaro</p>
+        <p class="role">
+          <span data-lang="es">Ingeniero de Sistemas · Desarrollador de Software</span>
+          <span data-lang="en">Systems Engineer · Software Developer</span>
+        </p>
+      </div>
+      <div class="contact">
+        <p>Medellín, Colombia · +57 300 275 0183</p>
+        <p>sell3.1998@hotmail.com</p>
+        <p>linkedin.com/in/santiago-lopez-06812410a</p>
+        <p>thiago-lopez.vercel.app</p>
+      </div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <!-- Español -->
+  <div class="body" data-lang="es">
+    <p>
+      Soy ingeniero de sistemas y desarrollador de software, con más de 7 años de experiencia en aplicaciones web y
+      móviles, desde la lógica de negocio hasta la interfaz.
+    </p>
+    <p>
+      Actualmente formo parte de <strong>Taggley</strong>, plataforma de análisis de video con IA, donde desarrollo las
+      apps de iOS y Android con React Native, TypeScript y Swift, y la aplicación web con React y FastAPI. He
+      desarrollado la revisión de video con anotaciones sincronizadas, optimizado la subida de videos de gran tamaño e
+      implementado las suscripciones de App Store.
+    </p>
+    <p>
+      En empresas como <strong>Homepower</strong>, <strong>Techboss</strong> y <strong>Sipremcol</strong> he creado una
+      librería de componentes UI con StencilJS, integrado comunicación en tiempo real con WebSocket, WebRTC y MQTT,
+      migrado aplicaciones de Vue 2 a Vue 3 y liderado el frontend de sistemas de gestión.
+    </p>
+    <p>
+      Me adapto con facilidad al trabajo remoto y en equipo. Cuento con disponibilidad inmediata y quedo atento a la
+      posibilidad de conversar sobre cómo puedo aportar.
+    </p>
+  </div>
+
+  <!-- English -->
+  <div class="body" data-lang="en">
+    <p>
+      I am a systems engineer and software developer with over 7 years of experience in web and mobile applications,
+      from business logic to the user interface.
+    </p>
+    <p>
+      I am currently part of <strong>Taggley</strong>, an AI-powered video analysis platform, where I develop the iOS
+      and Android apps with React Native, TypeScript and Swift, and the web application with React and FastAPI. I have
+      built video review with synced annotations, optimized large video uploads and implemented App Store
+      subscriptions.
+    </p>
+    <p>
+      At companies such as <strong>Homepower</strong>, <strong>Techboss</strong> and <strong>Sipremcol</strong> I have
+      created a UI component library with StencilJS, integrated real-time communication with WebSocket, WebRTC and
+      MQTT, migrated applications from Vue 2 to Vue 3 and led frontend development of management systems.
+    </p>
+    <p>
+      I adapt easily to remote and team work. I am available immediately and would welcome the opportunity to discuss
+      how I can contribute.
+    </p>
+  </div>
+
+  <div class="signature">
+    <p data-lang="es">Atentamente,</p>
+    <p data-lang="en">Sincerely,</p>
+    <p class="name-sign">Santiago López Lázaro</p>
+  </div>
+
+  <footer>
+    <p><span>Frontend</span>React · React Native · Vue.js · Angular · TypeScript</p>
+    <p><span>Backend</span>Node.js · Python (FastAPI) · PHP (Laravel) · PostgreSQL · MySQL · MongoDB · Redis</p>
+    <p><span>Cloud · DevOps</span>AWS (EC2, S3, CloudFront) · Docker</p>
+  </footer>
+</div>
+</body>
+</html>
