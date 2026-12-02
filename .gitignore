@@ -9,7 +9,8 @@ lerna-debug.log*
 
 node_modules
 .DS_Store
-dist
+# dist se versiona: el despliegue sirve esta carpeta tal cual
+#dist
 dist-ssr
 coverage
 *.local
@@ -32,3 +33,4 @@ coverage
 # Tool caches
 /graft/
 .playwright-mcp/
+design/
